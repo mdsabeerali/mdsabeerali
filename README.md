@@ -28,7 +28,7 @@ I turn raw data into answers: cleaning and exploring datasets, building ML model
 | **[IPL Analytics (2008–2024)](https://github.com/mdsabeerali/IPL-Analytics-with-EDA)** | Exploratory analysis of 17 seasons of IPL match data, covering team performance, toss impact, venues and match outcomes. Includes a written report and presentation. | pandas · seaborn · matplotlib |
 | **[Pizza Sales Dashboard](https://github.com/mdsabeerali/Pizza-Sales)** | SQL queries for business KPIs (revenue, average order value, orders, pizzas sold) and an interactive **Tableau** dashboard of sales trends and best and worst sellers. | SQL · Tableau |
 | **[Premier League Match Outcome Prediction](https://github.com/mdsabeerali/Football_MatchOutcome_Prediction)** | Predicts match results from match stats (xG, possession, shots, venue, opponent) using tree-based classifiers. | pandas · scikit-learn |
-| **[Hyderabad Real Estate Price Prediction](https://github.com/mdsabeerali/RealEstate_Price_Prediction)** | Predicts property prices from Hyderabad listings data. Covers feature engineering, PCA and a Random Forest regressor evaluated with MAE, RMSE and R². | pandas · scikit-learn |
+| **[Hyderabad Real Estate Price Prediction](https://github.com/mdsabeerali/RealEstate_Price_Prediction)** | Predicts property prices from Hyderabad listings data. Uses a Random Forest regressor (R² 0.85, ~13% typical error). | pandas · scikit-learn |
 
 <details>
 <summary><b>Other projects (CS fundamentals)</b></summary>
