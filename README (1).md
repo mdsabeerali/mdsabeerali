@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:mdsabeerali04@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/mdsabeerali?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 </p>
 
@@ -13,8 +13,9 @@
 
 I turn raw data into answers: cleaning and exploring datasets, building ML models, and presenting the results as dashboards and APIs that other people can use.
 
-- 🎓 YOUR DEGREE, YOUR COLLEGE (YEAR)
-- 📍 YOUR CITY, India
+- 🎓 B.Tech in Computer Science & Engineering (Data Science with ML), Lovely Professional University
+- 📍 Kadapa, India
+- 📧 mdsabeerali04@gmail.com
 - 🔍 Open to **Data Analyst / Data Science** roles
 
 ---
@@ -46,7 +47,6 @@ I turn raw data into answers: cleaning and exploring datasets, building ML model
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 **Data & ML**  
@@ -67,5 +67,7 @@ I turn raw data into answers: cleaning and exploring datasets, building ML model
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
+
+<p align="center"><i>Always open to talking about data, cricket and football analytics, or opportunities. Reach out on LinkedIn!</i></p>
 
 <p align="center"><i>Always open to talking about data, cricket and football analytics, or opportunities. Reach out on LinkedIn!</i></p>
