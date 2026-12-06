@@ -53,16 +53,6 @@ Exploratory analysis of 17 IPL seasons covering team performance, match outcomes
 ![](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
 </td>
-<td width="50%" valign="top">
-
-### 🏠 [Hyderabad Real Estate Prices](https://github.com/mdsabeerali/RealEstate_Price_Prediction)
-Predicts sale prices of 7,776 Hyderabad listings with a Random Forest regressor trained on log price, with no target leakage.
-
-![](https://img.shields.io/badge/R²-0.85-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/Typical_error-13%25-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
@@ -88,6 +78,15 @@ Classifies Win, Draw or Loss from match stats such as xG, possession and shots. 
 <tr>
 <td width="50%" valign="top">
 
+### 🏠 [Hyderabad Real Estate Prices](https://github.com/mdsabeerali/RealEstate_Price_Prediction)
+Predicts sale prices of 7,776 Hyderabad listings with a Random Forest regressor trained on log price, with no target leakage.
+
+![](https://img.shields.io/badge/R²-0.85-2C9FAF?style=flat-square)
+![](https://img.shields.io/badge/Typical_error-13%25-2C9FAF?style=flat-square)
+![](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🧰 Other projects
 - [Banking Management System](https://github.com/mdsabeerali/BMS): OOP in Python
