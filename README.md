@@ -19,7 +19,7 @@
 </tr>
 </table>
 
-<img src="stack.svg" width="100%" alt="Tech stack: Python, SQL, C, Java, pandas, NumPy, scikit-learn, XGBoost, NLTK, Tableau, Matplotlib, Seaborn, Flask, Jupyter, Git"/>
+<img src="stack.svg" width="100%" alt="Tech stack: Python, SQL, Java, pandas, NumPy, scikit-learn, XGBoost, NLTK, Tableau, Matplotlib, Seaborn, Flask, Jupyter, Git"/>
 
 <img src="title-connect.svg" width="100%" alt="Let's connect"/>
 
