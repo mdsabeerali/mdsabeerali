@@ -45,6 +45,16 @@ Classifies customer reviews as positive or negative. Handles class imbalance wit
 </td>
 <td width="50%" valign="top">
 
+### 🏏 [IPL Analytics 2008–2024](https://github.com/mdsabeerali/IPL-Analytics-with-EDA)
+Exploratory analysis of 17 IPL seasons covering team performance, match outcomes and trends, with a written report and presentation.
+
+![](https://img.shields.io/badge/EDA-2C9FAF?style=flat-square)
+![](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🏠 [Hyderabad Real Estate Prices](https://github.com/mdsabeerali/RealEstate_Price_Prediction)
 Predicts sale prices of 7,776 Hyderabad listings with a Random Forest regressor trained on log price, with no target leakage.
 
@@ -78,15 +88,6 @@ Classifies Win, Draw or Loss from match stats such as xG, possession and shots. 
 <tr>
 <td width="50%" valign="top">
 
-### 🏏 [IPL Analytics 2008–2024](https://github.com/mdsabeerali/IPL-Analytics-with-EDA)
-Exploratory analysis of 17 IPL seasons covering team performance, match outcomes and trends, with a written report and presentation.
-
-![](https://img.shields.io/badge/EDA-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
 
 ### 🧰 Other projects
 - [Banking Management System](https://github.com/mdsabeerali/BMS): OOP in Python
