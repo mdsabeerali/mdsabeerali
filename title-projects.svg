@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#C084FC"/></linearGradient></defs>
+<rect x="0" y="22" width="6" height="40" rx="3" fill="url(#g)"/>
+<text x="22" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="url(#g)">Featured projects</text>
+<text x="22" y="74" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8B9BB4">Click any card to open the repository</text>
+</svg>

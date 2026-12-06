@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="48" viewBox="0 0 222 48">
+<rect x="1" y="1" width="220" height="46" rx="23" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.7"/>
+<circle cx="26" cy="24" r="13" fill="#A78BFA"/>
+<text x="26" y="29" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0B1220">{}</text>
+<text x="50" y="30" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#E6EDF7">All repositories</text>
+</svg>
