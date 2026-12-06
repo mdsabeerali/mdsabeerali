@@ -33,71 +33,76 @@ class MahammedSabeer:
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="45%" valign="middle"><a href="https://github.com/mdsabeerali/Sentiment-Analysis-on-Amazon-Alexa-Customer-Reviews"><img src="assets/alexa.png" width="100%" alt="Alexa Review Sentiment"/></a></td>
+<td width="55%" valign="middle">
 
 ### 💬 [Alexa Review Sentiment](https://github.com/mdsabeerali/Sentiment-Analysis-on-Amazon-Alexa-Customer-Reviews)
-Classifies customer reviews as positive or negative. Handles class imbalance with SMOTE, compares RF, XGBoost and Decision Tree, and serves predictions through a **Flask API**.
 
-![](https://img.shields.io/badge/NLP-154F5B?style=flat-square)
-![](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
-![](https://img.shields.io/badge/Flask_API-000000?style=flat-square&logo=flask&logoColor=white)
+Classifies 3,149 Amazon Alexa reviews as positive or negative. Uses NLTK preprocessing and bag-of-words features, handles the 92/8 class imbalance with SMOTE, and compares Random Forest, XGBoost and Decision Tree. The final model is served through a <b>Flask API</b> that handles single and bulk (CSV) predictions.
+
+<img src="https://img.shields.io/badge/NLP-154F5B?style=flat-square"/> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/> <img src="https://img.shields.io/badge/Flask_API-000000?style=flat-square&logo=flask&logoColor=white"/>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="55%" valign="middle">
 
 ### 🏏 [IPL Analytics 2008–2024](https://github.com/mdsabeerali/IPL-Analytics-with-EDA)
-Exploratory analysis of 17 IPL seasons covering team performance, match outcomes and trends, with a written report and presentation.
 
-![](https://img.shields.io/badge/EDA-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+Exploratory analysis of 17 IPL seasons: team win records, toss decisions, venues, innings scores, and how powerplay, middle-overs and death-overs scoring has changed over the years. Includes a written report and presentation.
+
+<img src="https://img.shields.io/badge/EDA-2C9FAF?style=flat-square"/> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
 
 </td>
+<td width="45%" valign="middle"><a href="https://github.com/mdsabeerali/IPL-Analytics-with-EDA"><img src="assets/ipl.png" width="100%" alt="IPL Analytics 2008–2024"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="45%" valign="middle"><a href="https://github.com/mdsabeerali/Pizza-Sales"><img src="assets/pizza.png" width="100%" alt="Pizza Sales Dashboard"/></a></td>
+<td width="55%" valign="middle">
 
 ### 🍕 [Pizza Sales Dashboard](https://github.com/mdsabeerali/Pizza-Sales)
-SQL KPIs and an interactive **Tableau** dashboard covering a full year of orders: revenue trends, category and size mix, and best and worst sellers.
 
-![](https://img.shields.io/badge/21K+_orders-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
+Business KPIs calculated in <b>SQL</b> (revenue, average order value, orders, pizzas per order) and an interactive <b>Tableau</b> dashboard showing hourly and weekly trends, sales mix by category and size, and best and worst sellers.
 
-</td>
-<td width="50%" valign="top">
-
-### ⚽ [Premier League Match Outcomes](https://github.com/mdsabeerali/Football_MatchOutcome_Prediction)
-Classifies Win, Draw or Loss from match stats such as xG, possession and shots. xGA and xG turn out to be the strongest drivers of the result.
-
-![](https://img.shields.io/badge/Accuracy-64%25-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/Random_Forest-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square"/> <img src="https://img.shields.io/badge/Dashboard-2C9FAF?style=flat-square"/>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="middle">
 
-### 🏠 [Hyderabad Real Estate Prices](https://github.com/mdsabeerali/RealEstate_Price_Prediction)
-Predicts sale prices of 7,776 Hyderabad listings with a Random Forest regressor trained on log price, with no target leakage.
+### ⚽ [Premier League Match Outcomes](https://github.com/mdsabeerali/Football_MatchOutcome_Prediction)
 
-![](https://img.shields.io/badge/R²-0.85-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/Typical_error-13%25-2C9FAF?style=flat-square)
-![](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+Classifies Win, Draw or Loss from 1,389 Premier League team-matches using xG, possession, shots and venue. Random Forest reaches <b>64% accuracy</b> against a 39% baseline, and xGA and xG are the strongest drivers of the result.
+
+<img src="https://img.shields.io/badge/Accuracy-64%25-2C9FAF?style=flat-square"/> <img src="https://img.shields.io/badge/Random_Forest-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="middle"><a href="https://github.com/mdsabeerali/Football_MatchOutcome_Prediction"><img src="assets/football.png" width="100%" alt="Premier League Match Outcomes"/></a></td>
+</tr>
+<tr>
+<td width="45%" valign="middle"><a href="https://github.com/mdsabeerali/RealEstate_Price_Prediction"><img src="assets/realestate.png" width="100%" alt="Hyderabad Real Estate Prices"/></a></td>
+<td width="55%" valign="middle">
 
-### 🧰 Other projects
-- [Banking Management System](https://github.com/mdsabeerali/BMS): OOP in Python
-- [File System Simulator](https://github.com/mdsabeerali/File-System): C
-- [Employee Payroll](https://github.com/mdsabeerali/EmployeePayroll): Java
+### 🏠 [Hyderabad Real Estate Prices](https://github.com/mdsabeerali/RealEstate_Price_Prediction)
 
-[**See all repositories →**](https://github.com/mdsabeerali?tab=repositories)
+Predicts sale prices for 7,776 Hyderabad listings with a Random Forest trained on log price, with no target leakage. Achieves <b>R² 0.85</b> and a typical error of 13%. Area, property type and bedrooms are the main price drivers.
+
+<img src="https://img.shields.io/badge/R²-0.85-2C9FAF?style=flat-square"/> <img src="https://img.shields.io/badge/Typical_error-13%25-2C9FAF?style=flat-square"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>🧰 Other projects</b></summary>
+<br>
+
+- [Banking Management System](https://github.com/mdsabeerali/BMS): OOP in Python
+- [File System Simulator](https://github.com/mdsabeerali/File-System): C
+- [Employee Payroll](https://github.com/mdsabeerali/EmployeePayroll): Java
+
+</details>
 
 ---
 
